@@ -13,7 +13,7 @@ public class Main {
         int remainingDistance = marathonDistance - distanceTraveled;
         do {
             if (distanceTraveled % 500 == 0) {
-                System.out.println("Держитесь! Осталось" + remainingDistance + " метров");
+                System.out.println("Держитесь! Осталось " + remainingDistance + " метров");
             }
             distanceTraveled++;
             remainingDistance = marathonDistance - distanceTraveled;
@@ -22,7 +22,7 @@ public class Main {
         for (distanceTraveled = 0; distanceTraveled <= marathonDistance; distanceTraveled++) {
             if (distanceTraveled > 0 && distanceTraveled % 500 == 0) {
                 remainingDistance = marathonDistance - distanceTraveled;
-                System.out.println("Держитесь! Осталось" + remainingDistance + " метров");
+                System.out.println("Держитесь! Осталось " + remainingDistance + " метров");
             }
         }
         System.out.println("Задание 3. Вариант 1");
